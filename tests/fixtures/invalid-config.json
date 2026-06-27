@@ -1,0 +1,8 @@
+{
+  "apiKey": "test-api-key",
+  "categories": [
+    "business",
+    "technology"
+  ],
+  "outputFile": "output/test-digest.html"
+}

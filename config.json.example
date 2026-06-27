@@ -1,0 +1,11 @@
+{
+  "apiKey": "your-api-key-here",
+  "categories": [
+    "business",
+    "entertainment",
+    "general",
+    "health",
+    "science"
+  ],
+  "outputFile": "output/digest.html"
+}
